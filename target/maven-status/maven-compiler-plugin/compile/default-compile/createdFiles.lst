@@ -1,0 +1,5 @@
+Modelos\Estudio.class
+com\mycompany\animevault\AnimeVault.class
+Modelos\Genero.class
+Modelos\Animes.class
+Dao\EstudioDao.class
